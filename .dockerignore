@@ -1,0 +1,48 @@
+# Build artifacts
+.build/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# Swift Package Manager
+.swiftpm/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS files
+.DS_Store
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+
+# Git
+.git/
+.gitignore
+
+# Documentation and examples
+README.md
+Claude.md
+*.md
+
+# Testing artifacts - exclude from Docker build
+Tests/
+
+# Claude Code artifacts
+.claude/
+
+# Docker artifacts
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Environment and config files (optional, keep if needed)
+.env*
+
+# Logs
+*.log
+logs/
